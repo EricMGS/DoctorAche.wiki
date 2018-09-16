@@ -9,3 +9,5 @@ A ideia inicial de funcionamento é de implementar um chatbot capaz de interagir
 O meio de comunicação com o chatbot será via texto, podendo posteriormente ser adicionado a comunicação via voz.
 
 A identificação das doenças será feita a partir de acessos à um banco de dados que conterá as mesmas relacionadas aos sintomas comuns dela.
+
+É isto!
